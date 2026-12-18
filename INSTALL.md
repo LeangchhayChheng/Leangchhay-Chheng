@@ -45,7 +45,7 @@ Technology Creator | Digital Strategist | Cybersecurity, AI, Linux & Automation
 
 Suggested location: **Cambodia**
 
-Add your actual published website URL under the website field when available. The URL supplied for this request is your GitHub profile itself, so a separate web address was not guessed.
+Open https://github.com/settings/profile and enter your published portfolio in the Website field: https://leangchhaychheng.leangchhaychheng.workers.dev/ Then save the profile.
 
 Review whether you want your personal email and portrait to appear publicly; both were previously provided for your portfolio.
 

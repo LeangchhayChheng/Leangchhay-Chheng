@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://leangchhaychheng.leangchhaychheng.workers.dev/"><b>Personal Website</b></a> ·
   <a href="https://github.com/LeangchhayChheng?tab=repositories">Repositories</a> ·
   <a href="https://www.linkedin.com/in/leangchhay-c-6524ba36a">LinkedIn</a> ·
   <a href="https://youtube.com/@leangchhayc?si=ljyr3BUFS9kpkINc">YouTube</a> ·
@@ -51,7 +52,7 @@ A personal website designed around my technology interests, public projects, and
 - Public GitHub repository feed and project showcase
 - Public-profile chat assistant
 
-[Explore my public repositories →](https://github.com/LeangchhayChheng?tab=repositories)
+[**Visit my live portfolio →**](https://leangchhaychheng.leangchhaychheng.workers.dev/) · [Explore my public repositories →](https://github.com/LeangchhayChheng?tab=repositories)
 
 ## Current focus
 
@@ -63,6 +64,7 @@ A personal website designed around my technology interests, public projects, and
 
 | Platform | Link |
 | :--- | :--- |
+| Website | [Personal portfolio](https://leangchhaychheng.leangchhaychheng.workers.dev/) |
 | GitHub | [@LeangchhayChheng](https://github.com/LeangchhayChheng) |
 | YouTube | [@leangchhayc](https://youtube.com/@leangchhayc?si=ljyr3BUFS9kpkINc) |
 | TikTok | [@leangchhayjchheng](https://www.tiktok.com/@leangchhayjchheng?_r=1&_t=ZS-9CKNSlz20qy) |
