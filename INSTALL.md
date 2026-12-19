@@ -45,7 +45,7 @@ Technology Creator | Digital Strategist | Cybersecurity, AI, Linux & Automation
 
 Suggested location: **Cambodia**
 
-Open https://github.com/settings/profile and enter your published portfolio in the Website field: https://leangchhaychheng.leangchhaychheng.workers.dev/ Then save the profile.
+Open https://github.com/settings/profile and enter your published portfolio in the Website field: https://leangchhaychheng.site/ Then save the profile.
 
 Review whether you want your personal email and portrait to appear publicly; both were previously provided for your portfolio.
 
